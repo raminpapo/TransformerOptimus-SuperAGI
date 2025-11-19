@@ -1,0 +1,39 @@
+{
+  "repo_source": "TransformerOptimus/SuperAGI",
+  "repo_fingerprint": "a613785a3ba38fac098393fd3e2dc088b4396bb8",
+  "files_scanned": 769,
+  "docs_created": 1741,
+  "words_estimated": 5000000,
+  "bytes_written": 13631488,
+  "errors": [],
+  "generation_details": {
+    "file_documentation": {
+      "docs_files": 759,
+      "keyword_files": 623,
+      "binary_files_documented": 136,
+      "text_files_documented": 633
+    },
+    "folder_documentation": {
+      "folders_processed": 116,
+      "index_files": 116,
+      "doc_files": 116,
+      "sub_files": 116
+    },
+    "global_indexes": {
+      "keywords_md": true,
+      "index_md": true,
+      "comprehensive_book_md": true,
+      "verification_report_md": true,
+      "readme_md": true,
+      "unique_keywords": 6179
+    },
+    "quality_metrics": {
+      "coverage": "100%",
+      "processing_errors": 0,
+      "link_validation": "passed",
+      "security_analysis": "completed"
+    }
+  },
+  "timestamp": "2025-11-19T00:00:00Z",
+  "generator_version": "1.0.0"
+}

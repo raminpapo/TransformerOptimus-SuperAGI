@@ -1,0 +1,6948 @@
+{
+  "repo_name": "TransformerOptimus/SuperAGI",
+  "commit_sha": "a613785a3ba38fac098393fd3e2dc088b4396bb8",
+  "scan_timestamp": "2025-11-19T02:07:37.787064Z",
+  "generator_version": "1.0.0",
+  "files": [
+    {
+      "path": "./CODE_OF_CONDUCT.md",
+      "size": 5202,
+      "extension": ".md",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./docker-compose.yaml",
+      "size": 1633,
+      "extension": ".yaml",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./.github/PULL_REQUEST_TEMPLATE.md",
+      "size": 1364,
+      "extension": ".md",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./.github/workflows/codeql.yml",
+      "size": 2527,
+      "extension": ".yml",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./.github/workflows/ci.yml",
+      "size": 3563,
+      "extension": ".yml",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./.github/ISSUE_TEMPLATE/1.BUG_REPORT.yml",
+      "size": 5895,
+      "extension": ".yml",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./LICENSE",
+      "size": 1075,
+      "extension": "",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./.gitignore",
+      "size": 398,
+      "extension": "",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./.pre-commit-config.yaml",
+      "size": 168,
+      "extension": ".yaml",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./entrypoint.sh",
+      "size": 292,
+      "extension": ".sh",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./workspace/output/.temp",
+      "size": 0,
+      "extension": "",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./workspace/output/testing.txt",
+      "size": 14,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./workspace/input/.temp",
+      "size": 0,
+      "extension": "",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./local-llm",
+      "size": 2065,
+      "extension": "",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./README.MD",
+      "size": 22668,
+      "extension": ".md",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./ui.py",
+      "size": 2083,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./docker-compose.image.example.yaml",
+      "size": 1627,
+      "extension": ".yaml",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./DockerfileCelery",
+      "size": 798,
+      "extension": "",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/env.py",
+      "size": 3497,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/40affbf3022b_add_filter_colume_in_webhooks.py",
+      "size": 687,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/9419b3340af7_create_agent_workflow.py",
+      "size": 2685,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/661ec8a4c32e_open_ai_error_handling.py",
+      "size": 883,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/1d54db311055_add_permissions.py",
+      "size": 1566,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/8962bed0d809_creating_agent_templates.py",
+      "size": 1973,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/2cc1179834b0_agent_executions_modified.py",
+      "size": 835,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/598cfb37292a_adding_agent_templates.py",
+      "size": 2826,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/fe234ea6e9bc_modify_agent_workflow_tables.py",
+      "size": 1309,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/d9b3436197eb_renaming_templates.py",
+      "size": 1153,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/a91808a89623_added_resources.py",
+      "size": 1488,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/2fbd6472112c_add_feed_group_id_to_execution_and_feed.py",
+      "size": 744,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/5184645e9f12_add_question_to_agent_execution_.py",
+      "size": 538,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/5d5f801f28e7_create_model_table.py",
+      "size": 1346,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/be1d922bf2ad_create_call_logs_table.py",
+      "size": 1186,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/35e47f20475b_renamed_tokens_calls.py",
+      "size": 1172,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/3356a2f89a33_added_configurations_table.py",
+      "size": 1661,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/cac478732572_delete_agent_feature.py",
+      "size": 507,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/c5c19944c90c_create_oauth_tokens.py",
+      "size": 2107,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/9270eb5a8475_local_llms.py",
+      "size": 681,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/d8315244ea43_updated_tool_configs.py",
+      "size": 964,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/e39295ec089c_creating_events.py",
+      "size": 1528,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/516ecc1c723d_adding_marketplace_template_id_to_agent_.py",
+      "size": 594,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/71e3980d55f5_knowledge_and_vector_dbs.py",
+      "size": 3549,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/44b0d6f2d1b3_init_models.py",
+      "size": 6061,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/7a3e336c0fba_added_tools_related_models.py",
+      "size": 1813,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/c02f3d759bf3_add_summary_to_resource.py",
+      "size": 682,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/83424de1347e_added_agent_execution_config.py",
+      "size": 1033,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/ba60b12ae109_create_agent_scheduler.py",
+      "size": 1886,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/2f97c068fab9_resource_modified.py",
+      "size": 834,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/446884dcae58_add_api_key_and_web_hook.py",
+      "size": 2185,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/467e85d5e1cd_updated_resources_added_exec_id.py",
+      "size": 716,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/520aa6776347_create_models_config.py",
+      "size": 1005,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/c4f2f6ba602a_agent_workflow_wait_step.py",
+      "size": 1202,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/versions/3867bb00a495_added_first_login_source.py",
+      "size": 700,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/script.py.mako",
+      "size": 510,
+      "extension": ".mako",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./migrations/README",
+      "size": 38,
+      "extension": "",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./nginx/default.conf",
+      "size": 737,
+      "extension": ".conf",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./.dockerignore",
+      "size": 256,
+      "extension": "",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./run.sh",
+      "size": 2007,
+      "extension": ".sh",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./test_main.http",
+      "size": 156,
+      "extension": ".http",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./cli2.py",
+      "size": 2814,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./requirements.txt",
+      "size": 2900,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./entrypoint_celery.sh",
+      "size": 183,
+      "extension": ".sh",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./run.bat",
+      "size": 928,
+      "extension": ".bat",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./main.py",
+      "size": 17374,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./DockerfileRedis",
+      "size": 36,
+      "extension": "",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./install_tool_dependencies.sh",
+      "size": 882,
+      "extension": ".sh",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./wait-for-it.sh",
+      "size": 5227,
+      "extension": ".sh",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./test.py",
+      "size": 3970,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./alembic.ini",
+      "size": 3412,
+      "extension": ".ini",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./local-llm-gpu",
+      "size": 2799,
+      "extension": "",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./.do/deploy.template.yaml",
+      "size": 1957,
+      "extension": ".yaml",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./.do/app.yaml",
+      "size": 1796,
+      "extension": ".yaml",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./CONTRIBUTING.md",
+      "size": 5356,
+      "extension": ".md",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./static/super-agi-1.png",
+      "size": 80104,
+      "extension": ".png",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./tools.json",
+      "size": 20,
+      "extension": ".json",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./Dockerfile",
+      "size": 997,
+      "extension": "",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/resource_manager/resource_summary.py",
+      "size": 4446,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/resource_manager/resource_manager.py",
+      "size": 4878,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/resource_manager/file_manager.py",
+      "size": 6990,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/resource_manager/llama_vector_store_factory.py",
+      "size": 2602,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/resource_manager/llama_document_summary.py",
+      "size": 2641,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/resource_manager/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/vector_embeddings/vector_embedding_factory.py",
+      "size": 1695,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/vector_embeddings/weaviate.py",
+      "size": 461,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/vector_embeddings/base.py",
+      "size": 315,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/vector_embeddings/qdrant.py",
+      "size": 528,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/vector_embeddings/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/vector_embeddings/pinecone.py",
+      "size": 524,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/worker.py",
+      "size": 4801,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/base_model.py",
+      "size": 2433,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/models_config.py",
+      "size": 7473,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/agent_execution_permission.py",
+      "size": 1983,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/agent_template.py",
+      "size": 8032,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/tool.py",
+      "size": 4273,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/db.py",
+      "size": 1906,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/organisation.py",
+      "size": 2134,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/knowledge_configs.py",
+      "size": 3133,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/workflows/agent_workflow_step.py",
+      "size": 12159,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/workflows/agent_workflow.py",
+      "size": 3530,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/workflows/iteration_workflow.py",
+      "size": 4219,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/workflows/agent_workflow_step_wait.py",
+      "size": 2745,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/workflows/iteration_workflow_step.py",
+      "size": 4121,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/workflows/agent_workflow_step_tool.py",
+      "size": 4733,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/workflows/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/vector_db_indices.py",
+      "size": 2335,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/toolkit.py",
+      "size": 6370,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/agent_execution_feed.py",
+      "size": 2976,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/budget.py",
+      "size": 769,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/webhooks.py",
+      "size": 598,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/project.py",
+      "size": 2192,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/models.py",
+      "size": 9975,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/knowledges.py",
+      "size": 4742,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/resource.py",
+      "size": 2484,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/events.py",
+      "size": 1356,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/oauth_tokens.py",
+      "size": 1832,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/agent_config.py",
+      "size": 4822,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/vector_db_configs.py",
+      "size": 1862,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/call_logs.py",
+      "size": 1463,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/marketplace_stats.py",
+      "size": 2327,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/configuration.py",
+      "size": 4628,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/vector_dbs.py",
+      "size": 2360,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/agent_execution_config.py",
+      "size": 8840,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/agent_template_config.py",
+      "size": 2299,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/agent_execution.py",
+      "size": 9037,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/types/validate_llm_api_key_request.py",
+      "size": 118,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/types/agent_config.py",
+      "size": 259,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/types/login_request.py",
+      "size": 97,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/types/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/tool_config.py",
+      "size": 3923,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/webhook_events.py",
+      "size": 546,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/agent_schedule.py",
+      "size": 2991,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/__init__.py",
+      "size": 210,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/agent.py",
+      "size": 11157,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/api_key.py",
+      "size": 1312,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/models/user.py",
+      "size": 1161,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/jira/search_issues.py",
+      "size": 3715,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/jira/tool.py",
+      "size": 1116,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/jira/README.MD",
+      "size": 3349,
+      "extension": ".md",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/jira/jira_toolkit.py",
+      "size": 1255,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/jira/get_projects.py",
+      "size": 1417,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/jira/edit_issue.py",
+      "size": 1636,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/jira/create_issue.py",
+      "size": 1383,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/jira/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/duck_duck_go/duck_duck_go_search_toolkit.py",
+      "size": 743,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/duck_duck_go/duck_duck_go_search.py",
+      "size": 7357,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/duck_duck_go/README.md",
+      "size": 681,
+      "extension": ".md",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/duck_duck_go/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/base_tool.py",
+      "size": 7773,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/image_generation/README.MD",
+      "size": 835,
+      "extension": ".md",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/image_generation/README.STABLE_DIFFUSION.md",
+      "size": 2555,
+      "extension": ".md",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/image_generation/dalle_image_gen.py",
+      "size": 2890,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/image_generation/stable_diffusion_image_gen.py",
+      "size": 3936,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/image_generation/image_generation_toolkit.py",
+      "size": 1076,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/image_generation/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/instagram_tool/instagram.py",
+      "size": 8610,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/instagram_tool/README.MD",
+      "size": 2388,
+      "extension": ".md",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/instagram_tool/instagram_toolkit.py",
+      "size": 860,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/instagram_tool/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/twitter/send_tweets.py",
+      "size": 1771,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/twitter/README.md",
+      "size": 2900,
+      "extension": ".md",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/twitter/twitter_toolkit.py",
+      "size": 812,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/google_search/README.MD",
+      "size": 789,
+      "extension": ".md",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/google_search/google_search.py",
+      "size": 3496,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/google_search/google_search_toolkit.py",
+      "size": 913,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/google_search/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/file/read_file.py",
+      "size": 4040,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/file/write_file.py",
+      "size": 1514,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/file/delete_file.py",
+      "size": 2064,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/file/list_files.py",
+      "size": 2694,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/file/file_toolkit.py",
+      "size": 887,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/file/append_file.py",
+      "size": 2975,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/file/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/email/send_email_attachment.py",
+      "size": 6325,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/email/read_email.py",
+      "size": 3944,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/email/send_email.py",
+      "size": 3350,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/email/README.md",
+      "size": 4374,
+      "extension": ".md",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/email/email_toolkit.py",
+      "size": 1733,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/email/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/google_serp_search/google_serp_search_toolkit.py",
+      "size": 793,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/google_serp_search/README.md",
+      "size": 1371,
+      "extension": ".md",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/google_serp_search/google_serp_search.py",
+      "size": 2714,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/google_serp_search/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/webscaper/README.MD",
+      "size": 743,
+      "extension": ".md",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/webscaper/tools.py",
+      "size": 1240,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/webscaper/web_scraper_toolkit.py",
+      "size": 562,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/webscaper/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/slack/slack_toolkit.py",
+      "size": 694,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/slack/README.md",
+      "size": 2586,
+      "extension": ".md",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/slack/send_message.py",
+      "size": 1681,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/slack/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/apollo/apollo_toolkit.py",
+      "size": 637,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/apollo/apollo_search.py",
+      "size": 5027,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/apollo/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/knowledge_search/knowledge_search.py",
+      "size": 3058,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/knowledge_search/knowledge_search_toolkit.py",
+      "size": 731,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/code/README.MD",
+      "size": 1578,
+      "extension": ".md",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/code/coding_toolkit.py",
+      "size": 710,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/code/write_spec.py",
+      "size": 3342,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/code/prompts/generate_logic.txt",
+      "size": 633,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/code/prompts/write_test.txt",
+      "size": 562,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/code/prompts/write_code.txt",
+      "size": 1562,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/code/prompts/write_spec.txt",
+      "size": 581,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/code/prompts/improve_code.txt",
+      "size": 1159,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/code/improve_code.py",
+      "size": 4210,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/code/write_test.py",
+      "size": 5013,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/code/write_code.py",
+      "size": 5105,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/code/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/tool_response_query_manager.py",
+      "size": 929,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/thinking/thinking_toolkit.py",
+      "size": 564,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/thinking/tools.py",
+      "size": 3087,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/thinking/prompts/thinking.txt",
+      "size": 452,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/thinking/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/resource/resource_toolkit.py",
+      "size": 852,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/resource/query_resource.py",
+      "size": 3363,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/resource/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/google_calendar/google_calendar_toolkit.py",
+      "size": 1236,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/google_calendar/list_calendar_events.py",
+      "size": 4290,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/google_calendar/create_calendar_event.py",
+      "size": 3590,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/google_calendar/delete_calendar_event.py",
+      "size": 1528,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/google_calendar/README.md",
+      "size": 5310,
+      "extension": ".md",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/google_calendar/event_details_calendar.py",
+      "size": 2172,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/github/README.MD",
+      "size": 3787,
+      "extension": ".md",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/github/delete_file.py",
+      "size": 3846,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/github/prompts/code_review.txt",
+      "size": 1569,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/github/add_file.py",
+      "size": 3679,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/github/search_repo.py",
+      "size": 2011,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/github/review_pull_request.py",
+      "size": 7395,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/github/fetch_pull_request.py",
+      "size": 2361,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/github/github_toolkit.py",
+      "size": 1212,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/github/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/searx/README.MD",
+      "size": 788,
+      "extension": ".md",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/searx/search_scraper.py",
+      "size": 3143,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/searx/searx.py",
+      "size": 2601,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/searx/searx_toolkit.py",
+      "size": 618,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tools/searx/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/jobs/agent_executor.py",
+      "size": 10847,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/jobs/scheduling_executor.py",
+      "size": 4219,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/jobs/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/helper/webpage_extractor.py",
+      "size": 7000,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/helper/twitter_tokens.py",
+      "size": 3286,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/helper/google_serp.py",
+      "size": 4142,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/helper/twitter_helper.py",
+      "size": 3111,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/helper/token_counter.py",
+      "size": 3436,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/helper/s3_helper.py",
+      "size": 5810,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/helper/json_cleaner.py",
+      "size": 3113,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/helper/feed_parser.py",
+      "size": 2238,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/helper/webhook_manager.py",
+      "size": 1926,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/helper/google_search.py",
+      "size": 3876,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/helper/agent_schedule_helper.py",
+      "size": 7698,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/helper/models_helper.py",
+      "size": 573,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/helper/llm_loader.py",
+      "size": 1072,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/helper/imap_email.py",
+      "size": 1259,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/helper/error_handler.py",
+      "size": 593,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/helper/encyption_helper.py",
+      "size": 1173,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/helper/tool_helper.py",
+      "size": 14172,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/helper/validate_csv.py",
+      "size": 874,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/helper/resource_helper.py",
+      "size": 7626,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/helper/read_email.py",
+      "size": 2505,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/helper/time_helper.py",
+      "size": 1666,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/helper/calendar_date.py",
+      "size": 3463,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/helper/github_helper.py",
+      "size": 19739,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/helper/prompt_reader.py",
+      "size": 856,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/helper/auth.py",
+      "size": 3156,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/helper/google_calendar_creds.py",
+      "size": 3405,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/config/config.py",
+      "size": 1645,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/config/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/apm/analytics_helper.py",
+      "size": 9643,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/apm/event_handler.py",
+      "size": 895,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/apm/tools_handler.py",
+      "size": 7641,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/apm/knowledge_handler.py",
+      "size": 5971,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/apm/call_log_helper.py",
+      "size": 3698,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/apm/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/agent/output_handler.py",
+      "size": 9495,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/agent/tool_builder.py",
+      "size": 5322,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/agent/agent_tool_step_handler.py",
+      "size": 13259,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/agent/prompts/agent_queue_input.txt",
+      "size": 291,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/agent/prompts/agent_summary.txt",
+      "size": 517,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/agent/prompts/agent_recursive_summary.txt",
+      "size": 803,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/agent/prompts/prioritize_tasks.txt",
+      "size": 629,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/agent/prompts/analyse_task.txt",
+      "size": 1261,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/agent/prompts/agent_tool_input.txt",
+      "size": 824,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/agent/prompts/superagi.txt",
+      "size": 2503,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/agent/prompts/agent_tool_output.txt",
+      "size": 300,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/agent/prompts/create_tasks.txt",
+      "size": 693,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/agent/prompts/initialize_tasks.txt",
+      "size": 483,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/agent/task_queue.py",
+      "size": 1551,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/agent/output_parser.py",
+      "size": 2548,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/agent/agent_message_builder.py",
+      "size": 9157,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/agent/workflow_seed.py",
+      "size": 19591,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/agent/tool_executor.py",
+      "size": 3123,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/agent/agent_workflow_step_wait_handler.py",
+      "size": 2239,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/agent/agent_prompt_builder.py",
+      "size": 6179,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/agent/agent_iteration_step_handler.py",
+      "size": 13758,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/agent/common_types.py",
+      "size": 279,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/agent/agent_prompt_template.py",
+      "size": 2473,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/agent/types/agent_execution_status.py",
+      "size": 566,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/agent/types/wait_step_status.py",
+      "size": 466,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/agent/types/agent_workflow_step_action_types.py",
+      "size": 474,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/agent/types/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/agent/queue_step_handler.py",
+      "size": 5820,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/agent/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/llms/base_llm.py",
+      "size": 437,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/llms/grammar/json.gbnf",
+      "size": 595,
+      "extension": ".gbnf",
+      "is_binary": false,
+      "is_text": false,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/llms/llm_model_factory.py",
+      "size": 2528,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/llms/utils/huggingface_utils/tasks.py",
+      "size": 3610,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/llms/utils/huggingface_utils/public_endpoints.py",
+      "size": 65,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/llms/utils/huggingface_utils/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/llms/utils/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/llms/hugging_face.py",
+      "size": 3708,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/llms/openai.py",
+      "size": 4459,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/llms/replicate.py",
+      "size": 3561,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/llms/google_palm.py",
+      "size": 3433,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/llms/local_llm.py",
+      "size": 3234,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/llms/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/image_llms/base_image_llm.py",
+      "size": 235,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/image_llms/openai_dalle.py",
+      "size": 1274,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/image_llms/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/tool_manager.py",
+      "size": 4896,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/vector_store/document.py",
+      "size": 323,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/vector_store/chromadb.py",
+      "size": 3626,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/vector_store/redis.py",
+      "size": 6222,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/vector_store/weaviate.py",
+      "size": 5312,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/vector_store/embedding/base.py",
+      "size": 133,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/vector_store/embedding/palm.py",
+      "size": 445,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/vector_store/embedding/openai.py",
+      "size": 981,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/vector_store/embedding/__init__.py",
+      "size": 177,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/vector_store/base.py",
+      "size": 1396,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/vector_store/vector_factory.py",
+      "size": 4645,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/vector_store/qdrant.py",
+      "size": 10738,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/vector_store/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/vector_store/pinecone.py",
+      "size": 5120,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/lib/logger.py",
+      "size": 2466,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/api/agent.py",
+      "size": 17721,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/agent_execution_permission.py",
+      "size": 6414,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/agent_template.py",
+      "size": 22236,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/tool.py",
+      "size": 3252,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/twitter_oauth.py",
+      "size": 3504,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/organisation.py",
+      "size": 5965,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/knowledge_configs.py",
+      "size": 593,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/vector_db_indices.py",
+      "size": 2559,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/toolkit.py",
+      "size": 13759,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/agent_execution_feed.py",
+      "size": 9204,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/agent_workflow.py",
+      "size": 703,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/budget.py",
+      "size": 2155,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/models_controller.py",
+      "size": 8141,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/project.py",
+      "size": 4370,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/resources.py",
+      "size": 5825,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/knowledges.py",
+      "size": 8739,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/google_oauth.py",
+      "size": 4011,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/marketplace_stats.py",
+      "size": 739,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/config.py",
+      "size": 5403,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/webhook.py",
+      "size": 3088,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/vector_dbs.py",
+      "size": 7294,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/agent_execution_config.py",
+      "size": 4133,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/agent_execution.py",
+      "size": 17574,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/types/agent_publish_config.py",
+      "size": 524,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/types/agent_with_config.py",
+      "size": 1626,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/types/agent_with_config_schedule.py",
+      "size": 285,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/types/models_types.py",
+      "size": 447,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/types/agent_execution_config.py",
+      "size": 786,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/types/agent_schedule.py",
+      "size": 305,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/analytics.py",
+      "size": 4888,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/tool_config.py",
+      "size": 7314,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/agent.py",
+      "size": 17677,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/api_key.py",
+      "size": 2018,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/controllers/user.py",
+      "size": 3884,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/types/common.py",
+      "size": 892,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/types/model_source_types.py",
+      "size": 1122,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/types/queue_status.py",
+      "size": 442,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/types/vector_store_types.py",
+      "size": 472,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/types/storage_types.py",
+      "size": 387,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/types/key_type.py",
+      "size": 371,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/types/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./superagi/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./package.json",
+      "size": 82,
+      "extension": ".json",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./run_gui.sh",
+      "size": 884,
+      "extension": ".sh",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./docker-compose-dev.yaml",
+      "size": 1638,
+      "extension": ".yaml",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./config_template.yaml",
+      "size": 4627,
+      "extension": ".yaml",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./.gitattributes",
+      "size": 17,
+      "extension": "",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/tools/google_calendar/create_event_test.py",
+      "size": 3623,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/tools/google_calendar/event_details_test.py",
+      "size": 3066,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/tools/google_calendar/delete_event_test.py",
+      "size": 1892,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/tools/google_calendar/list_events_test.py",
+      "size": 2133,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/resource_manager/test_save_document_to_vector_store.py",
+      "size": 1407,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/resource_manager/test_file_manager.py",
+      "size": 1749,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/resource_manager/test_llama_vector_store_factory.py",
+      "size": 1334,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/resource_manager/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/resource_manager/test_llama_document_creation.py",
+      "size": 1961,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/vector_embeddings/test_vector_embedding_factory.py",
+      "size": 1815,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/vector_embeddings/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/test_migrations_multiheads.py",
+      "size": 1445,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/models/test_models_config.py",
+      "size": 4800,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/models/test_agent_execution_feed.py",
+      "size": 1334,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/models/test_tool_config.py",
+      "size": 1201,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/models/test_tool.py",
+      "size": 1141,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/models/test_models.py",
+      "size": 8253,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/models/test_toolkit.py",
+      "size": 8812,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/models/test_agent_execution.py",
+      "size": 3875,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/models/test_project.py",
+      "size": 1467,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/models/test_events.py",
+      "size": 1120,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/models/test_agent_workflow_step.py",
+      "size": 7606,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/models/test_marketplace_stats.py",
+      "size": 1566,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/models/test_knowledge_configs.py",
+      "size": 1811,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/models/test_agent_template.py",
+      "size": 2840,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/models/test_iteration_workflow.py",
+      "size": 2369,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/models/test_agent_workflow_step_tool.py",
+      "size": 1787,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/models/test_agent_schedule.py",
+      "size": 880,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/models/test_agent.py",
+      "size": 1669,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/models/test_vector_db_indices.py",
+      "size": 1712,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/models/test_vector_dbs.py",
+      "size": 2195,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/models/test_agent_workflow.py",
+      "size": 1306,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/models/test_iteration_workflow_step.py",
+      "size": 1354,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/models/test_call_logs.py",
+      "size": 1889,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/models/test_vector_db_configs.py",
+      "size": 1613,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/models/test_agent_execution_config.py",
+      "size": 1194,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/models/test_api_key.py",
+      "size": 3085,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/models/test_configuration.py",
+      "size": 1708,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/models/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/jira/test_create_issue.py",
+      "size": 937,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/jira/test_edit_issue.py",
+      "size": 986,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/jira/test_get_projects.py",
+      "size": 841,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/jira/test_search_issues.py",
+      "size": 1274,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/jira/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/duck_duck_go/test_duckduckgo_results.py",
+      "size": 2181,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/duck_duck_go/test_duckduckgo_toolkit.py",
+      "size": 1172,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/duck_duck_go/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/image_generation/test_stable_diffusion_image_gen.py",
+      "size": 2874,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/image_generation/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/image_generation/test_dalle_image_gen.py",
+      "size": 2813,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/instagram_tool/test_instagram_toolkit.py",
+      "size": 1133,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/instagram_tool/test_instagram_tool.py",
+      "size": 2354,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/instagram_tool/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/twitter/test_send_tweets.py",
+      "size": 2467,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/file/test_read_file.py",
+      "size": 4848,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/file/test_list_files.py",
+      "size": 1258,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/file/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/email/test_send_email_attachment.py",
+      "size": 2091,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/email/test_read_email.py",
+      "size": 1276,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/email/test_send_email.py",
+      "size": 2158,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/email/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/knowledge_tool/test_knowledge_search.py",
+      "size": 1495,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/knowledge_tool/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/code/test_write_spec.py",
+      "size": 1075,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/code/test_write_code.py",
+      "size": 1724,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/code/test_improve_code.py",
+      "size": 1984,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/code/test_write_test.py",
+      "size": 2307,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/code/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/test_search_repo.py",
+      "size": 1468,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/github/test_add_file.py",
+      "size": 2268,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/github/test_github_delete.py",
+      "size": 2136,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/github/test_review_pull_request.py",
+      "size": 3069,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/github/test_fetch_pull_request.py",
+      "size": 2229,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/github/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/searx/test_searx_toolkit.py",
+      "size": 1154,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/tools/searx/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/jobs/conftest.py",
+      "size": 217,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/jobs/test_scheduling_executor.py",
+      "size": 1765,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/jobs/test_resource_summary.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/jobs/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/helper/test_webhooks.py",
+      "size": 2294,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/helper/test_feed_parser.py",
+      "size": 751,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/helper/test_error_handling.py",
+      "size": 666,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/helper/test_resource_helper.py",
+      "size": 3123,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/helper/test_json_cleaner.py",
+      "size": 744,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/helper/test_s3_helper.py",
+      "size": 5132,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/helper/test_time_helper.py",
+      "size": 763,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/helper/test_token_counter.py",
+      "size": 1919,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/helper/test_agent_schedule_helper.py",
+      "size": 4523,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/helper/test_github_helper.py",
+      "size": 7705,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/helper/test_calendar_date.py",
+      "size": 3343,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/helper/test_twitter_tokens.py",
+      "size": 2294,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/helper/test_twitter_helper.py",
+      "size": 1851,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/helper/test_tool_helper.py",
+      "size": 6297,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/helper/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/apm/test_tools_handler.py",
+      "size": 5082,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/apm/test_knowledge_handler.py",
+      "size": 3806,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/apm/test_call_log_helper.py",
+      "size": 2347,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/apm/test_analytics_helper.py",
+      "size": 1230,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/apm/test_event_handler.py",
+      "size": 869,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/apm/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/agent/test_agent_tool_step_handler.py",
+      "size": 11425,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/agent/test_task_queue.py",
+      "size": 1700,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/agent/test_agent_iteration_step_handler.py",
+      "size": 6542,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/agent/test_output_parser.py",
+      "size": 1000,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/agent/test_agent_workflow_step_wait_handler.py",
+      "size": 2495,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/agent/test_tool_executor.py",
+      "size": 1914,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/agent/test_output_handler.py",
+      "size": 6183,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/agent/test_agent_prompt_builder.py",
+      "size": 3928,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/agent/test_agent_prompt_template.py",
+      "size": 1806,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/agent/test_tool_builder.py",
+      "size": 1334,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/agent/test_queue_step_handler.py",
+      "size": 3219,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/agent/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/agent/test_agent_message_builder.py",
+      "size": 5121,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/llms/test_google_palm.py",
+      "size": 1236,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/llms/test_hugging_face.py",
+      "size": 3008,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/llms/test_model_factory.py",
+      "size": 3255,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/llms/test_replicate.py",
+      "size": 2138,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/llms/test_open_ai.py",
+      "size": 1353,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/llms/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/vector_store/test_chromadb.py",
+      "size": 1873,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/vector_store/test_vector_factory.py",
+      "size": 2532,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/vector_store/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/vector_store/test_redis.py",
+      "size": 1357,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/controllers/api/test_agent.py",
+      "size": 9591,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/controllers/api/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/controllers/test_tool_config.py",
+      "size": 6376,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/controllers/test_tool.py",
+      "size": 2827,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/controllers/test_analytics.py",
+      "size": 3529,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/controllers/test_toolkit.py",
+      "size": 5815,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/controllers/test_agent_execution.py",
+      "size": 2145,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/controllers/test_models_controller.py",
+      "size": 5116,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/controllers/test_agent_template.py",
+      "size": 5769,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/controllers/test_user.py",
+      "size": 1400,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/controllers/test_update_agent_config_table.py",
+      "size": 1225,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/controllers/test_agent.py",
+      "size": 8730,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/controllers/test_publish_agent.py",
+      "size": 2318,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/controllers/test_agent_execution_config.py",
+      "size": 2613,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/controllers/test_agent_execution_feeds.py",
+      "size": 1653,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/controllers/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/types/test_model_source_types.py",
+      "size": 1182,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/types/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/test_tool_manager.py",
+      "size": 3025,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/unit_tests/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/integration_tests/vector_embeddings/test_weaviate.py",
+      "size": 885,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/integration_tests/vector_embeddings/test_pinecone.py",
+      "size": 910,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/integration_tests/vector_embeddings/test_qdrant.py",
+      "size": 932,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/integration_tests/vector_embeddings/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/integration_tests/vector_store/test_weaviate.py",
+      "size": 3628,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/integration_tests/vector_store/test_qdrant.py",
+      "size": 1580,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/integration_tests/vector_store/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/integration_tests/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tests/__init__.py",
+      "size": 0,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/next.config.js",
+      "size": 185,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/app/globals.css",
+      "size": 2205,
+      "extension": ".css",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/app/favicon.ico",
+      "size": 10432,
+      "extension": ".ico",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/app/layout.js",
+      "size": 253,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/jsconfig.json",
+      "size": 73,
+      "extension": ".json",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/.dockerignore",
+      "size": 160,
+      "extension": "",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/public/images/twitter_icon.svg",
+      "size": 33201,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/calls_made.svg",
+      "size": 988,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/database.svg",
+      "size": 2712,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/schedule.svg",
+      "size": 1694,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/widgets.svg",
+      "size": 2677,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/custom_tool.svg",
+      "size": 2318,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/filemanager_icon.svg",
+      "size": 30357,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/cancel_presentation.svg",
+      "size": 2022,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/agent_cluster.svg",
+      "size": 5518,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/marketplace_download.svg",
+      "size": 2339,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/google_serp_icon.svg",
+      "size": 43525,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/searx_icon.svg",
+      "size": 94545,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/agents_light-1.svg",
+      "size": 2575,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/instagram.png",
+      "size": 67772,
+      "extension": ".png",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/discord.svg",
+      "size": 1884,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/superagi_logo.png",
+      "size": 4930,
+      "extension": ".png",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/close_fullscreen.svg",
+      "size": 1819,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/arrow_forward_ios.svg",
+      "size": 975,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/undo.svg",
+      "size": 1406,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/is_verified.svg",
+      "size": 2175,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/apm.svg",
+      "size": 2432,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/huggingface_logo.svg",
+      "size": 245225,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/openai_logo.svg",
+      "size": 225235,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/replicate_logo.svg",
+      "size": 8095,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/dropdown_down.svg",
+      "size": 984,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/no_permissions.svg",
+      "size": 561,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/event_repeat.svg",
+      "size": 3302,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/model_light.svg",
+      "size": 1487,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/close_history.svg",
+      "size": 1775,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/key.svg",
+      "size": 2463,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/watermark.png",
+      "size": 14635,
+      "extension": ".png",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/apollo_logo.png",
+      "size": 5807,
+      "extension": ".png",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/embedding_light.svg",
+      "size": 3151,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/backtotop.svg",
+      "size": 2865,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/books.svg",
+      "size": 1515,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/data_info_alert.svg",
+      "size": 2672,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/arrow_downward_dropdown.svg",
+      "size": 1058,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/loading.gif",
+      "size": 226464,
+      "extension": ".gif",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/tools.svg",
+      "size": 2536,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/knowledeg_logo.png",
+      "size": 78972,
+      "extension": ".png",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/github_white.svg",
+      "size": 1296,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/google_search_icon.svg",
+      "size": 49559,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/duckduckgo_icon.png",
+      "size": 39918,
+      "extension": ".png",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/tools_light.svg",
+      "size": 2536,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/close.svg",
+      "size": 1241,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/deployed_code.svg",
+      "size": 1497,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/sign-in-logo.svg",
+      "size": 8610,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/clear_input.svg",
+      "size": 2411,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/download.svg",
+      "size": 2044,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/marketplace_empty.svg",
+      "size": 3671,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/chat_paste_go.svg",
+      "size": 2862,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/tokens_consumed.svg",
+      "size": 1558,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/qdrant.svg",
+      "size": 2088,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/profile_pic.png",
+      "size": 1074,
+      "extension": ".png",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/docs_icon.svg",
+      "size": 4973,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/superagi_logo_beta.png",
+      "size": 9997,
+      "extension": ".png",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/dropdown_up.svg",
+      "size": 982,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/bolt.svg",
+      "size": 541,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/arrow_down.svg",
+      "size": 981,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/add.svg",
+      "size": 1175,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/download_icon.svg",
+      "size": 1993,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/stack.svg",
+      "size": 2742,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/update.svg",
+      "size": 2150,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/event_available.svg",
+      "size": 2878,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/github_icon.svg",
+      "size": 25352,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/plus.png",
+      "size": 344,
+      "extension": ".png",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/slack_icon.svg",
+      "size": 10070,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/runs_made.svg",
+      "size": 1099,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/webhook_icon.svg",
+      "size": 4151,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/zip_file.svg",
+      "size": 10572,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/copy_icon.svg",
+      "size": 1595,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/fact_check.svg",
+      "size": 2942,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/mongoDB.svg",
+      "size": 2157,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/img_file.svg",
+      "size": 1129,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/send.svg",
+      "size": 774,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/default_tool.svg",
+      "size": 20386,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/history.svg",
+      "size": 1580,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/notion_logo.png",
+      "size": 62312,
+      "extension": ".png",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/home_storage.svg",
+      "size": 2269,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/xls_file.svg",
+      "size": 3617,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/google_analytics_logo.png",
+      "size": 19215,
+      "extension": ".png",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/eventSchedule.png",
+      "size": 221624,
+      "extension": ".png",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/pdf_file.svg",
+      "size": 45126,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/gmail_icon.svg",
+      "size": 20322,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/three_dots_vertical.svg",
+      "size": 1458,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/weaviate.svg",
+      "size": 17903,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/txt_file.svg",
+      "size": 846,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/all_match.svg",
+      "size": 2158,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/google_calender_icon.svg",
+      "size": 65188,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/jira_icon.svg",
+      "size": 114528,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/check.svg",
+      "size": 792,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/google_palm_logo.svg",
+      "size": 862526,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/open_in_new.svg",
+      "size": 1867,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/key_white.svg",
+      "size": 2265,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/active_icon.svg",
+      "size": 660,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/marketplace_logo.png",
+      "size": 707,
+      "extension": ".png",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/embedding.svg",
+      "size": 3151,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/upload_icon_dark.svg",
+      "size": 2064,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/models_icon_dropdown.svg",
+      "size": 1576,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/calendar.png",
+      "size": 42708,
+      "extension": ".png",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/icon_error.svg",
+      "size": 2320,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/expand_more.svg",
+      "size": 950,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/settings.svg",
+      "size": 4318,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/arrow_downward.svg",
+      "size": 1187,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/instructions.svg",
+      "size": 5190,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/arrow_back.svg",
+      "size": 1201,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/knowledge.svg",
+      "size": 1508,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/action_console.svg",
+      "size": 2147,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/marketplace.svg",
+      "size": 2654,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/arrow_outward.svg",
+      "size": 1091,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/info.svg",
+      "size": 2313,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/arrow_forward.svg",
+      "size": 972,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/calendarIcon.png",
+      "size": 658952,
+      "extension": ".png",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/pinecone.svg",
+      "size": 31209,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/project.svg",
+      "size": 2029,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/default_file.svg",
+      "size": 246,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/agent_cluster_light.svg",
+      "size": 5518,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/flag.svg",
+      "size": 1186,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/webscraper_icon.svg",
+      "size": 79001,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/models.svg",
+      "size": 1298,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/gmail.png",
+      "size": 31295,
+      "extension": ".png",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/tools_dark.svg",
+      "size": 2538,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/upload_icon.svg",
+      "size": 2066,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/plus_symbol.svg",
+      "size": 1176,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/three_dots.svg",
+      "size": 1516,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/run_icon.svg",
+      "size": 542,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/close_light.svg",
+      "size": 1240,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/arrow_forward_secondary.svg",
+      "size": 1202,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/icon_info.svg",
+      "size": 2315,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/tick.svg",
+      "size": 1004,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/overview.svg",
+      "size": 3300,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/github.svg",
+      "size": 960,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/agents_icon_dropdown.svg",
+      "size": 2718,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/public/images/agents_light.svg",
+      "size": 2575,
+      "extension": ".svg",
+      "is_binary": true,
+      "is_text": false,
+      "is_large": false,
+      "classification": "binary"
+    },
+    {
+      "path": "./gui/utils/eventBus.js",
+      "size": 140,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/utils/utils.js",
+      "size": 18939,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/api/apiConfig.js",
+      "size": 1275,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/api/DashboardService.js",
+      "size": 11955,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Dashboard/TopBar.js",
+      "size": 5957,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Dashboard/Dashboard.module.css",
+      "size": 2059,
+      "extension": ".css",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Dashboard/Content.js",
+      "size": 22364,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Dashboard/Settings/Webhooks.js",
+      "size": 5493,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Dashboard/Settings/ApiKeys.js",
+      "size": 12476,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Dashboard/Settings/DatabaseDetails.js",
+      "size": 8844,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Dashboard/Settings/Database.js",
+      "size": 8263,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Dashboard/Settings/AddDatabase.js",
+      "size": 16115,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Dashboard/Settings/Settings.js",
+      "size": 2641,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Dashboard/Settings/Model.js",
+      "size": 4615,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Dashboard/SideBar.js",
+      "size": 1870,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Knowledge/Knowledge.module.css",
+      "size": 1487,
+      "extension": ".css",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Knowledge/KnowledgeForm.js",
+      "size": 11355,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Knowledge/KnowledgeDetails.js",
+      "size": 10531,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Knowledge/AddKnowledge.js",
+      "size": 1755,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Knowledge/Knowledge.js",
+      "size": 2195,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/APM/ApmDashboard.js",
+      "size": 22362,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/APM/BarGraph.js",
+      "size": 1772,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/APM/Apm.module.css",
+      "size": 171,
+      "extension": ".css",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Agents/AgentSchedule.js",
+      "size": 16147,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Agents/ResourceList.js",
+      "size": 3707,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Agents/ResourceManager.js",
+      "size": 3979,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Agents/ActionConsole.js",
+      "size": 7166,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Agents/Agents.js",
+      "size": 1647,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Agents/RunHistory.js",
+      "size": 2628,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Agents/TaskQueue.js",
+      "size": 2439,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Agents/react-datetime.css",
+      "size": 4058,
+      "extension": ".css",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Agents/AgentWorkspace.js",
+      "size": 27765,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Agents/ActivityFeed.js",
+      "size": 8262,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Agents/AgentCreate.js",
+      "size": 63932,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Agents/Agents.module.css",
+      "size": 8782,
+      "extension": ".css",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Agents/Details.js",
+      "size": 11491,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Agents/AgentTemplatesList.js",
+      "size": 6202,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Marketplace/AgentTemplate.js",
+      "size": 10270,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Marketplace/ToolkitTemplate.js",
+      "size": 8968,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Marketplace/MarketAgent.js",
+      "size": 3075,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Marketplace/KnowledgeTemplate.js",
+      "size": 16931,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Marketplace/Market.js",
+      "size": 4604,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Marketplace/Market.module.css",
+      "size": 9091,
+      "extension": ".css",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Marketplace/MarketplacePublic.js",
+      "size": 1554,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Marketplace/MarketKnowledge.js",
+      "size": 3557,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Marketplace/MarketTools.js",
+      "size": 3171,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Models/ModelTemplate.js",
+      "size": 3189,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Models/AddModelMarketPlace.js",
+      "size": 7272,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Models/ModelMetrics.js",
+      "size": 4932,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Models/MarketModels.js",
+      "size": 4572,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Models/ModelInfo.js",
+      "size": 1586,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Models/AddModel.js",
+      "size": 567,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Models/ModelForm.js",
+      "size": 10699,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Models/Models.js",
+      "size": 1821,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Models/ModelDetails.js",
+      "size": 2359,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Toolkits/Tool.module.css",
+      "size": 4095,
+      "extension": ".css",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Toolkits/ToolkitWorkspace.js",
+      "size": 10623,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Toolkits/Toolkits.js",
+      "size": 1921,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Toolkits/Metrics.js",
+      "size": 5544,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/Content/Toolkits/AddTool.js",
+      "size": 2727,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/_app.css",
+      "size": 40962,
+      "extension": ".css",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/pages/_app.js",
+      "size": 11647,
+      "extension": ".js",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/DockerfileProd",
+      "size": 1057,
+      "extension": "",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/README.md",
+      "size": 1369,
+      "extension": ".md",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/Dockerfile",
+      "size": 500,
+      "extension": "",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/package.json",
+      "size": 932,
+      "extension": ".json",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/.eslintrc.json",
+      "size": 40,
+      "extension": ".json",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./gui/package-lock.json",
+      "size": 190460,
+      "extension": ".json",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tgwui/scripts/build_extensions.sh",
+      "size": 690,
+      "extension": ".sh",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tgwui/scripts/docker-entrypoint.sh",
+      "size": 1425,
+      "extension": ".sh",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tgwui/config/training/formats/alpaca-format.json",
+      "size": 478,
+      "extension": ".json",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tgwui/config/training/formats/alpaca-chatbot-format.json",
+      "size": 158,
+      "extension": ".json",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tgwui/config/training/datasets/put-trainer-datasets-here.txt",
+      "size": 0,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tgwui/config/presets/Special-Eta Sampling.yaml",
+      "size": 72,
+      "extension": ".yaml",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tgwui/config/presets/NovelAI-Lycaenidae.yaml",
+      "size": 93,
+      "extension": ".yaml",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tgwui/config/presets/NovelAI-Sphinx Moth.yaml",
+      "size": 95,
+      "extension": ".yaml",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tgwui/config/presets/NovelAI-Genesis.yaml",
+      "size": 95,
+      "extension": ".yaml",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tgwui/config/presets/Special-Contrastive Search.yaml",
+      "size": 45,
+      "extension": ".yaml",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tgwui/config/presets/NovelAI-Storywriter.yaml",
+      "size": 94,
+      "extension": ".yaml",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tgwui/config/presets/LLaMA-Precise.yaml",
+      "size": 94,
+      "extension": ".yaml",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tgwui/config/presets/NovelAI-Pleasing Results.yaml",
+      "size": 94,
+      "extension": ".yaml",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tgwui/config/presets/Kobold-Godlike.yaml",
+      "size": 93,
+      "extension": ".yaml",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tgwui/config/presets/Debug-deterministic.yaml",
+      "size": 17,
+      "extension": ".yaml",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tgwui/config/presets/NovelAI-Decadence.yaml",
+      "size": 91,
+      "extension": ".yaml",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tgwui/config/presets/Kobold-Liminal Drift.yaml",
+      "size": 93,
+      "extension": ".yaml",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tgwui/config/presets/Naive.yaml",
+      "size": 55,
+      "extension": ".yaml",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tgwui/config/presets/NovelAI-Ouroboros.yaml",
+      "size": 96,
+      "extension": ".yaml",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tgwui/config/presets/NovelAI-Best Guess.yaml",
+      "size": 95,
+      "extension": ".yaml",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tgwui/config/prompts/GPT-4chan.txt",
+      "size": 88,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tgwui/config/prompts/Alpaca-with-Input.txt",
+      "size": 222,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tgwui/config/prompts/QA.txt",
+      "size": 63,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tgwui/config/loras/place-your-loras-here.txt",
+      "size": 0,
+      "extension": ".txt",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./tgwui/DockerfileTGWUI",
+      "size": 4643,
+      "extension": "",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    },
+    {
+      "path": "./run_gui.py",
+      "size": 1553,
+      "extension": ".py",
+      "is_binary": false,
+      "is_text": true,
+      "is_large": false,
+      "classification": "text"
+    }
+  ],
+  "stats": {
+    "total_files": 769,
+    "text_files": 633,
+    "binary_files": 136,
+    "large_files": 0,
+    "total_bytes": 5961644
+  },
+  "completion_timestamp": "2025-11-19T02:15:32.792947Z",
+  "documentation_stats": {
+    "file_docs_created": 759,
+    "keyword_indexes_created": 623,
+    "folder_indexes_created": 116,
+    "folder_docs_created": 116,
+    "folder_keyword_aggregations": 116,
+    "total_markdown_files": 1734,
+    "total_documentation_size": "13M",
+    "unique_keywords": 6179,
+    "processing_errors": 0
+  }
+}

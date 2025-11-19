@@ -1,0 +1,99 @@
+# gui/package.json - Documentation
+
+## File Metadata
+- **Path**: `gui/package.json`
+- **Type**: .json
+- **Size**: 932 bytes
+- **Lines**: 39
+- **Words**: ~77
+- **Last Modified**: See git history
+
+---
+
+## Original Source Code
+
+```json
+{
+  "name": "super-agi",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "export": "next export"
+  },
+  "dependencies": {
+    "axios": "^1.4.0",
+    "bootstrap": "^5.2.3",
+    "date-fns": "^2.30.0",
+    "date-fns-tz": "^2.0.0",
+    "echarts": "^5.4.2",
+    "echarts-for-react": "^3.0.2",
+    "eslint": "8.40.0",
+    "eslint-config-next": "13.4.2",
+    "js-cookie": "^3.0.5",
+    "jszip": "^3.10.1",
+    "mitt": "^3.0.0",
+    "mixpanel-browser": "^2.47.0",
+    "moment": "^2.29.4",
+    "moment-timezone": "^0.5.43",
+    "next": "13.4.2",
+    "react": "18.2.0",
+    "react-datetime": "^3.2.0",
+    "react-dom": "18.2.0",
+    "react-draggable": "^4.4.5",
+    "react-grid-layout": "^1.3.4",
+    "react-markdown": "^8.0.7",
+    "react-spinners": "^0.13.8",
+    "react-tippy": "^1.4.0",
+    "react-toastify": "^9.1.3"
+  }
+}
+
+```
+
+---
+
+## High-Level Overview
+
+This configuration file defines settings for the SuperAGI system.
+- **Format**: JSON
+- **Configuration Keys**: 31
+
+---
+
+## Detailed Walkthrough
+
+---
+
+## Usage Examples
+
+See the source code above for usage details and configuration options.
+
+---
+
+## Performance & Security Notes
+
+No specific security concerns identified in automated analysis.
+
+---
+
+## Related Files
+
+No directly related files identified through import analysis.
+
+---
+
+## Tests & Verification
+
+Testing guidelines depend on the file type and usage context.
+
+---
+
+## Additional Notes
+
+This documentation was automatically generated. For the most up-to-date information, refer to the source code and git history.
+
+**Generated**: 2025-11-19T02:09:31.148565Z

@@ -1,0 +1,142 @@
+# gui/pages/Content/Marketplace/MarketKnowledge.js - Documentation
+
+## File Metadata
+- **Path**: `gui/pages/Content/Marketplace/MarketKnowledge.js`
+- **Type**: .js
+- **Size**: 3,557 bytes
+- **Lines**: 83
+- **Words**: ~243
+- **Last Modified**: See git history
+
+---
+
+## Original Source Code
+
+```javascript
+import React, {useEffect, useState} from "react";
+import Image from "next/image";
+import styles from './Market.module.css';
+import styles1 from '../Knowledge/Knowledge.module.css';
+import {EventBus} from "@/utils/eventBus";
+import {loadingTextEffect} from "@/utils/utils";
+import axios from 'axios';
+import {fetchKnowledgeTemplateList} from "@/pages/api/DashboardService";
+
+export default function MarketKnowledge() {
+  const [knowledgeTemplates, setKnowledgeTemplates] = useState([])
+  const [showMarketplace, setShowMarketplace] = useState(false);
+  const [isLoading, setIsLoading] = useState(true)
+  const [loadingText, setLoadingText] = useState("Loading Knowledge Templates");
+
+  useEffect(() => {
+    loadingTextEffect('Loading Knowledge Templates', setLoadingText, 500);
+
+    if (window.location.href.toLowerCase().includes('marketplace')) {
+      setShowMarketplace(true);
+      axios.get(`https://app.superagi.com/api/knowledges/marketplace/list/0`)
+        .then((response) => {
+          const data = response.data || [];
+          setKnowledgeTemplates(data);
+          setIsLoading(false);
+        })
+        .catch((error) => {
+          console.error('Error fetching knowledge templates:', error);
+        });
+    } else {
+      fetchKnowledgeTemplateList()
+        .then((response) => {
+          const data = response.data || [];
+          setKnowledgeTemplates(data);
+          setIsLoading(false);
+        })
+        .catch((error) => {
+          console.error('Error fetching knowledge templates:', error);
+        });
+    }
+  }, []);
+
+  function handleTemplateClick(item) {
+    const contentType = 'knowledge_template';
+    EventBus.emit('openTemplateDetails', {item, contentType});
+  }
+
+  return (
+    <div className={showMarketplace ? 'ml_8' : 'ml_3'}>
+      <div className="w_100 overflowY_auto mxh_78vh">
+        {!isLoading ? <div>
+          {knowledgeTemplates.length > 0 ? <div className="marketplaceGrid3">{knowledgeTemplates.map((item, index) => (
+            <div className="market_containers cursor_pointer" key={item.id} style={{cursor: 'pointer', display: 'block'}}
+                 onClick={() => handleTemplateClick(item)}>
+              <div style={{display: 'inline', overflow: 'auto'}}>
+                <div className="horizontal_space_between">
+                  <span>{item.name}</span>
+                  {item.is_installed &&
+                    <div className={styles1.installed_knowledge_card_class}>{'\u2713'}&nbsp;Installed</div>}
+                </div>
+                <div style={{
+                  color: '#888888',
+                  lineHeight: '16px',
+                  display: 'flex',
+                  alignItems: 'center',
+                  marginTop: item.is_installed ? '-2.5%' : ''
+                }}>by {item.contributed_by}&nbsp;{'\u00B7'}&nbsp;<Image
+                  width={14} height={14} src="/images/upload_icon.svg" alt="upload-icon"/>&nbsp;{item.install_number}
+                </div>
+                <div className="text_ellipsis mt_6 color_gray">{item.description}</div>
+              </div>
+            </div>
+          ))}</div> : <div className="center_container mt_40">
+            <Image width={150} height={60} src="/images/no_permissions.svg" alt="no-permissions"/>
+            <span className="feed_title mt_8" style={{marginTop: '8px'}}>No Knowledge found!</span>
+          </div>}
+        </div> : <div className="horizontal_container_center h_75vh">
+          <div className="signInInfo text_16 ff_sourceCode">{loadingText}</div>
+        </div>}
+      </div>
+    </div>
+  )
+}
+```
+
+---
+
+## High-Level Overview
+
+This file is part of the SuperAGI repository infrastructure.
+- **Purpose**: See content analysis below
+
+---
+
+## Detailed Walkthrough
+
+---
+
+## Usage Examples
+
+See the source code above for usage details and configuration options.
+
+---
+
+## Performance & Security Notes
+
+No specific security concerns identified in automated analysis.
+
+---
+
+## Related Files
+
+No directly related files identified through import analysis.
+
+---
+
+## Tests & Verification
+
+Testing guidelines depend on the file type and usage context.
+
+---
+
+## Additional Notes
+
+This documentation was automatically generated. For the most up-to-date information, refer to the source code and git history.
+
+**Generated**: 2025-11-19T02:09:31.104460Z
